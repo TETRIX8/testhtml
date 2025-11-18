@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML-Учебник: Понятно и Наглядно</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Пасхалка 1: Скрытое сообщение в консоли -->
+    <script>
+        console.log("%c🎉 Привет, исследователь кода!", "font-size: 20px; color: #ff6b6b; font-weight: bold;");
+        console.log("%cТы нашёл первую пасхалку! Это только начало... 😉", "font-size: 14px; color: #4ecdc4;");
+    </script>
+
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">📚 HTML-Учебник</h1>
+            <nav class="nav">
+                <a href="#basics" class="nav-link">Основы</a>
+                <a href="#tags" class="nav-link">Теги</a>
+                <a href="#tasks" class="nav-link">Задания</a>
+                <a href="#about" class="nav-link">О сайте</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Секция: Введение -->
+        <section class="hero">
+            <div class="container">
+                <h2>Добро пожаловать в мир HTML!</h2>
+                <p>Здесь ты узнаешь всё о HTML тегах простым и понятным языком. Готов начать?</p>
+                <a href="#tags" class="btn btn-primary">Начать обучение</a>
+            </div>
+        </section>
+
+        <!-- Секция: Основы HTML -->
+        <section id="basics" class="section">
+            <div class="container">
+                <h2>Что такое HTML?</h2>
+                <div class="content-grid">
+                    <div class="card">
+                        <h3>📖 Определение</h3>
+                        <p><strong>HTML</strong> (HyperText Markup Language) — это язык разметки для создания веб-страниц. Он описывает структуру содержимого с помощью специальных команд, называемых <strong>тегами</strong>.</p>
+                    </div>
+                    <div class="card">
+                        <h3>🔧 Как это работает?</h3>
+                        <p>Браузер читает HTML код и преобразует его в красивую страницу, которую ты видишь. Теги — это инструкции для браузера, что и как показывать.</p>
+                    </div>
+                    <div class="card">
+                        <h3>✨ Зачем это нужно?</h3>
+                        <p>HTML создаёт основу всех веб-сайтов. Без HTML нет веб-страниц! CSS украшает их, JavaScript делает интерактивными, но HTML — это фундамент.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция: Основные теги -->
+        <section id="tags" class="section section-light">
+            <div class="container">
+                <h2>Основные HTML теги</h2>
+                <p class="section-intro">Вот самые важные теги, которые нужно знать каждому веб-разработчику:</p>
+
+                <!-- Тег: h1-h6 -->
+                <div class="tag-card">
+                    <div class="tag-header">
+                        <h3>&lt;h1&gt; ... &lt;h6&gt;</h3>
+                        <span class="tag-category">Заголовки</span>
+                    </div>
+                    <div class="tag-content">
+                        <p><strong>Назначение:</strong> Создание заголовков разного уровня важности.</p>
+                        <p><strong>Как использовать:</strong></p>
+                        <div class="code-block">
+&lt;h1&gt;Самый важный заголовок&lt;/h1&gt;
+&lt;h2&gt;Заголовок второго уровня&lt;/h2&gt;
+&lt;h3&gt;Подзаголовок&lt;/h3&gt;
+                        </div>
+                        <p><strong>Пример на этой странице:</strong></p>
+                        <div class="example-box">
+                            <h1>h1 - Самый важный</h1>
+                            <h2>h2 - Второй уровень</h2>
+                            <h3>h3 - Третий уровень</h3>
+                        </div>
+                        <p><strong>💡 Совет:</strong> Используй h1 только один раз на странице для главного заголовка. Остальные теги используй для структуры.</p>
+                    </div>
+                </div>
+
+                <!-- Тег: p -->
+                <div class="tag-card">
+                    <div class="tag-header">
+                        <h3>&lt;p&gt;</h3>
+                        <span class="tag-category">Текст</span>
+                    </div>
+                    <div class="tag-content">
+                        <p><strong>Назначение:</strong> Создание абзацев текста.</p>
+                        <p><strong>Как использовать:</strong></p>
+                        <div class="code-block">
+&lt;p&gt;Это абзац текста. Браузер автоматически добавит отступ до и после.&lt;/p&gt;
+&lt;p&gt;Это второй абзац.&lt;/p&gt;
+                        </div>
+                        <p><strong>Пример:</strong></p>
+                        <div class="example-box">
+                            <p>Это первый абзац текста. Видишь, как браузер добавляет отступы?</p>
+                            <p>Это второй абзац. Каждый новый параграф начинается с новой строки.</p>
+                        </div>
+                        <p><strong>💡 Совет:</strong> Не используй несколько &lt;br&gt; вместо &lt;p&gt; для создания отступов. Это неправильно с точки зрения семантики.</p>
+                    </div>
+                </div>
+
+                <!-- Тег: a -->
+                <div class="tag-card">
+                    <div class="tag-header">
+                        <h3>&lt;a&gt;</h3>
+                        <span class="tag-category">Ссылки</span>
+                    </div>
+                    <div class="tag-content">
+                        <p><strong>Назначение:</strong> Создание гиперссылок для перехода на другие страницы.</p>
+                        <p><strong>Как использовать:</strong></p>
+                        <div class="code-block">
+&lt;a href="https://example.com"&gt;Нажми на меня!&lt;/a&gt;
+&lt;a href="page.html"&gt;Ссылка на другую страницу&lt;/a&gt;
+&lt;a href="#section"&gt;Ссылка на якорь на этой странице&lt;/a&gt;
+                        </div>
+                        <p><strong>Пример:</strong></p>
+                        <div class="example-box">
+                            <a href="https://www.google.com" target="_blank">Открыть Google</a><br><br>
+                            <a href="#basics">Перейти к основам</a>
+                        </div>
+                        <p><strong>💡 Совет:</strong> Атрибут <code>target="_blank"</code> открывает ссылку в новой вкладке. <code>href="#id"</code> создаёт якорь для перемещения по странице.</p>
+                    </div>
+                </div>
+
+                <!-- Тег: img -->
+                <div class="tag-card">
+                    <div class="tag-header">
+                        <h3>&lt;img&gt;</h3>
+                        <span class="tag-category">Изображения</span>
+                    </div>
+                    <div class="tag-content">
+                        <p><strong>Назначение:</strong> Вставка изображений на страницу.</p>
+                        <p><strong>Как использовать:</strong></p>
+                        <div class="code-block">
+&lt;img src="image.jpg" alt="Описание изображения"&gt;
+&lt;img src="logo.png" alt="Логотип" width="200" height="100"&gt;
+                        </div>
+                        <p><strong>Пример:</strong></p>
+                        <div class="example-box">
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='150'%3E%3Crect fill='%234ecdc4' width='200' height='150'/%3E%3Ctext x='50%25' y='50%25' font-size='24' fill='white' text-anchor='middle' dy='.3em'%3EИзображение%3C/text%3E%3C/svg%3E" alt="Пример изображения" width="200">
+                        </div>
+                        <p><strong>💡 Совет:</strong> Всегда используй атрибут <code>alt</code> для описания изображения. Это помогает людям с нарушениями зрения и улучшает SEO.</p>
+                    </div>
+                </div>
+
+                <!-- Тег: ul/ol/li -->
+                <div class="tag-card">
+                    <div class="tag-header">
+                        <h3>&lt;ul&gt;, &lt;ol&gt;, &lt;li&gt;</h3>
+                        <span class="tag-category">Списки</span>
+                    </div>
+                    <div class="tag-content">
+                        <p><strong>Назначение:</strong> Создание маркированных и нумерованных списков.</p>
+                        <p><strong>Как использовать:</strong></p>
+                        <div class="code-block">
+&lt;ul&gt;
+  &lt;li&gt;Пункт 1&lt;/li&gt;
+  &lt;li&gt;Пункт 2&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;ol&gt;
+  &lt;li&gt;Первый шаг&lt;/li&gt;
+  &lt;li&gt;Второй шаг&lt;/li&gt;
+&lt;/ol&gt;
+                        </div>
+                        <p><strong>Пример:</strong></p>
+                        <div class="example-box">
+                            <p><strong>Маркированный список (ul):</strong></p>
+                            <ul>
+                                <li>Молоко</li>
+                                <li>Хлеб</li>
+                                <li>Яйца</li>
+                            </ul>
+                            <p><strong>Нумерованный список (ol):</strong></p>
+                            <ol>
+                                <li>Откройте браузер</li>
+                                <li>Введите адрес сайта</li>
+                                <li>Нажмите Enter</li>
+                            </ol>
+                        </div>
+                        <p><strong>💡 Совет:</strong> <code>&lt;ul&gt;</code> для неупорядоченных списков, <code>&lt;ol&gt;</code> для упорядоченных. Каждый пункт должен быть в теге <code>&lt;li&gt;</code>.</p>
+                    </div>
+                </div>
+
+                <!-- Тег: div -->
+                <div class="tag-card">
+                    <div class="tag-header">
+                        <h3>&lt;div&gt;</h3>
+                        <span class="tag-category">Контейнер</span>
+                    </div>
+                    <div class="tag-content">
+                        <p><strong>Назначение:</strong> Создание контейнера для группировки элементов и применения стилей.</p>
+                        <p><strong>Как использовать:</strong></p>
+                        <div class="code-block">
+&lt;div class="card"&gt;
+  &lt;h3&gt;Заголовок карточки&lt;/h3&gt;
+  &lt;p&gt;Содержимое карточки&lt;/p&gt;
+&lt;/div&gt;
+                        </div>
+                        <p><strong>Пример:</strong></p>
+                        <div class="example-box">
+                            <div style="background: #f0f0f0; padding: 15px; border-radius: 5px;">
+                                <h4>Это div контейнер</h4>
+                                <p>Я могу содержать другие элементы и применять к ним стили CSS.</p>
+                            </div>
+                        </div>
+                        <p><strong>💡 Совет:</strong> <code>&lt;div&gt;</code> — это универсальный контейнер. Но если возможно, используй семантические теги вроде <code>&lt;header&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;article&gt;</code>.</p>
+                    </div>
+                </div>
+
+                <!-- Тег: button -->
+                <div class="tag-card">
+                    <div class="tag-header">
+                        <h3>&lt;button&gt;</h3>
+                        <span class="tag-category">Интерактивность</span>
+                    </div>
+                    <div class="tag-content">
+                        <p><strong>Назначение:</strong> Создание кнопок для взаимодействия с пользователем.</p>
+                        <p><strong>Как использовать:</strong></p>
+                        <div class="code-block">
+&lt;button&gt;Нажми на меня&lt;/button&gt;
+&lt;button type="submit"&gt;Отправить форму&lt;/button&gt;
+&lt;button onclick="alert('Привет!')"&gt;Интерактивная кнопка&lt;/button&gt;
+                        </div>
+                        <p><strong>Пример:</strong></p>
+                        <div class="example-box">
+                            <button onclick="alert('Ты нашёл вторую пасхалку! 🎊')">Нажми на меня</button>
+                            <button style="margin-left: 10px;">Обычная кнопка</button>
+                        </div>
+                        <p><strong>💡 Совет:</strong> Кнопки можно делать интерактивными с помощью JavaScript. Атрибут <code>onclick</code> выполняет код при клике.</p>
+                    </div>
+                </div>
+
+                <!-- Тег: form/input -->
+                <div class="tag-card">
+                    <div class="tag-header">
+                        <h3>&lt;form&gt;, &lt;input&gt;, &lt;label&gt;</h3>
+                        <span class="tag-category">Формы</span>
+                    </div>
+                    <div class="tag-content">
+                        <p><strong>Назначение:</strong> Создание форм для сбора информации от пользователя.</p>
+                        <p><strong>Как использовать:</strong></p>
+                        <div class="code-block">
+&lt;form&gt;
+  &lt;label for="name"&gt;Имя:&lt;/label&gt;
+  &lt;input type="text" id="name" name="name"&gt;
+  
+  &lt;label for="email"&gt;Email:&lt;/label&gt;
+  &lt;input type="email" id="email" name="email"&gt;
+  
+  &lt;button type="submit"&gt;Отправить&lt;/button&gt;
+&lt;/form&gt;
+                        </div>
+                        <p><strong>Пример:</strong></p>
+                        <div class="example-box">
+                            <form>
+                                <div style="margin-bottom: 10px;">
+                                    <label for="demo-name">Имя:</label><br>
+                                    <input type="text" id="demo-name" placeholder="Введи своё имя">
+                                </div>
+                                <div style="margin-bottom: 10px;">
+                                    <label for="demo-email">Email:</label><br>
+                                    <input type="email" id="demo-email" placeholder="твой@email.com">
+                                </div>
+                                <button type="submit">Отправить</button>
+                            </form>
+                        </div>
+                        <p><strong>💡 Совет:</strong> Всегда используй <code>&lt;label&gt;</code> для описания полей. Это улучшает доступность и удобство использования.</p>
+                    </div>
+                </div>
+
+                <!-- Тег: br/hr -->
+                <div class="tag-card">
+                    <div class="tag-header">
+                        <h3>&lt;br&gt;, &lt;hr&gt;</h3>
+                        <span class="tag-category">Разделители</span>
+                    </div>
+                    <div class="tag-content">
+                        <p><strong>Назначение:</strong> Создание разрывов строк и горизонтальных линий.</p>
+                        <p><strong>Как использовать:</strong></p>
+                        <div class="code-block">
+&lt;p&gt;Первая строка&lt;br&gt;Вторая строка&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;Текст после разделителя&lt;/p&gt;
+                        </div>
+                        <p><strong>Пример:</strong></p>
+                        <div class="example-box">
+                            <p>Первая строка<br>Вторая строка<br>Третья строка</p>
+                            <hr>
+                            <p>Текст после горизонтальной линии</p>
+                        </div>
+                        <p><strong>💡 Совет:</strong> <code>&lt;br&gt;</code> и <code>&lt;hr&gt;</code> — это самозакрывающиеся теги (не нужно писать закрывающий тег). Используй их экономно!</p>
+                    </div>
+                </div>
+
+                <!-- Тег: strong/em -->
+                <div class="tag-card">
+                    <div class="tag-header">
+                        <h3>&lt;strong&gt;, &lt;em&gt;, &lt;b&gt;, &lt;i&gt;</h3>
+                        <span class="tag-category">Форматирование текста</span>
+                    </div>
+                    <div class="tag-content">
+                        <p><strong>Назначение:</strong> Выделение и форматирование текста.</p>
+                        <p><strong>Как использовать:</strong></p>
+                        <div class="code-block">
+&lt;p&gt;Это &lt;strong&gt;важный&lt;/strong&gt; текст&lt;/p&gt;
+&lt;p&gt;Это &lt;em&gt;выделенный&lt;/em&gt; текст&lt;/p&gt;
+&lt;p&gt;Это &lt;b&gt;жирный&lt;/b&gt; текст&lt;/p&gt;
+&lt;p&gt;Это &lt;i&gt;курсив&lt;/i&gt;&lt;/p&gt;
+                        </div>
+                        <p><strong>Пример:</strong></p>
+                        <div class="example-box">
+                            <p>Это <strong>важный</strong> текст (семантический)</p>
+                            <p>Это <em>выделенный</em> текст (семантический)</p>
+                            <p>Это <b>жирный</b> текст (визуальный)</p>
+                            <p>Это <i>курсив</i> текст (визуальный)</p>
+                        </div>
+                        <p><strong>💡 Совет:</strong> Предпочитай <code>&lt;strong&gt;</code> и <code>&lt;em&gt;</code> вместо <code>&lt;b&gt;</code> и <code>&lt;i&gt;</code>. Они имеют семантическое значение и лучше для SEO.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Секция: Задания -->
+        <section id="tasks" class="section">
+            <div class="container">
+                <h2>🎯 Практические задания</h2>
+                <p class="section-intro">Проверь свои знания, выполнив эти задания:</p>
+
+                <div class="tasks-grid">
+                    <div class="task-card">
+                        <div class="task-number">1</div>
+                        <h3>Создай простую страницу</h3>
+                        <p>Создай HTML страницу с заголовком h1, двумя абзацами текста и ссылкой на Google.</p>
+                        <details>
+                            <summary>Показать подсказку</summary>
+                            <div class="hint">
+                                <p>Используй теги: <code>&lt;h1&gt;</code>, <code>&lt;p&gt;</code>, <code>&lt;a&gt;</code></p>
+                            </div>
+                        </details>
+                    </div>
+
+                    <div class="task-card">
+                        <div class="task-number">2</div>
+                        <h3>Создай список покупок</h3>
+                        <p>Создай маркированный список с 5 продуктами для покупок.</p>
+                        <details>
+                            <summary>Показать подсказку</summary>
+                            <div class="hint">
+                                <p>Используй теги: <code>&lt;ul&gt;</code>, <code>&lt;li&gt;</code></p>
+                            </div>
+                        </details>
+                    </div>
+
+                    <div class="task-card">
+                        <div class="task-number">3</div>
+                        <h3>Создай форму обратной связи</h3>
+                        <p>Создай форму с полями для имени, email и сообщения, плюс кнопка отправки.</p>
+                        <details>
+                            <summary>Показать подсказку</summary>
+                            <div class="hint">
+                                <p>Используй теги: <code>&lt;form&gt;</code>, <code>&lt;input&gt;</code>, <code>&lt;label&gt;</code>, <code>&lt;button&gt;</code></p>
+                            </div>
+                        </details>
+                    </div>
+
+                    <div class="task-card">
+                        <div class="task-number">4</div>
+                        <h3>Создай карточку товара</h3>
+                        <p>Создай div контейнер с изображением, названием товара, описанием и кнопкой "Купить".</p>
+                        <details>
+                            <summary>Показать подсказку</summary>
+                            <div class="hint">
+                                <p>Используй теги: <code>&lt;div&gt;</code>, <code>&lt;img&gt;</code>, <code>&lt;h3&gt;</code>, <code>&lt;p&gt;</code>, <code>&lt;button&gt;</code></p>
+                            </div>
+                        </details>
+                    </div>
+
+                    <div class="task-card">
+                        <div class="task-number">5</div>
+                        <h3>Создай рецепт</h3>
+                        <p>Создай страницу рецепта с ингредиентами (список) и пошаговыми инструкциями (нумерованный список).</p>
+                        <details>
+                            <summary>Показать подсказку</summary>
+                            <div class="hint">
+                                <p>Используй теги: <code>&lt;ul&gt;</code>, <code>&lt;ol&gt;</code>, <code>&lt;li&gt;</code>, <code>&lt;h2&gt;</code></p>
+                            </div>
+                        </details>
+                    </div>
+
+                    <div class="task-card">
+                        <div class="task-number">⭐</div>
+                        <h3>Найди все пасхалки!</h3>
+                        <p>На этом сайте спрятано несколько пасхалок. Найди их все и получи бонус! Подсказка: проверь консоль браузера (F12) и кликай на интерактивные элементы.</p>
+                        <details>
+                            <summary>Показать подсказку</summary>
+                            <div class="hint">
+                                <p>Пасхалка #2 уже найдена? Ищи ещё! 🔍</p>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция: О сайте -->
+        <section id="about" class="section section-light">
+            <div class="container">
+                <h2>ℹ️ О сайте</h2>
+                <div class="about-content">
+                    <p>Этот сайт создан для того, чтобы помочь тебе разобраться в основах HTML. Здесь ты найдёшь:</p>
+                    <ul>
+                        <li>✅ Понятные объяснения каждого тега</li>
+                        <li>✅ Примеры использования с кодом</li>
+                        <li>✅ Практические задания для закрепления</li>
+                        <li>✅ Полезные советы и рекомендации</li>
+                        <li>✅ Скрытые пасхалки для развлечения 😉</li>
+                    </ul>
+                    <p><strong>Помни:</strong> Лучший способ учиться — это практика! Создавай свои проекты, экспериментируй с кодом и не бойся ошибок.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 HTML-Учебник. Создано с ❤️ для обучения веб-разработке.</p>
+            <p class="easter-egg" onclick="triggerEasterEgg()">Нашёл третью пасхалку! 🎉</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
